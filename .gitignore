@@ -1,0 +1,9 @@
+# XAMPP/PHP .gitignore
+/vendor/
+*.log
+.env
+tmp/
+phpmyadmin/
+db_backup/
+.DS_Store
+Thumbs.db
